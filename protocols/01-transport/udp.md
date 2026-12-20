@@ -6,4 +6,4 @@
 
 **Как работает:** отправляет пакеты «вслепую» (fire-and-forget) без рукопожатия, подтверждений и повторов при потере. Обеспечивает минимальную задержку, перекладывая контроль целостности и порядка на уровень приложения.
 
-**Связи:** работает поверх [IP](../02-network/ip.md) / [IPv6](../02-network/ipv6.md); служит базой для [QUIC](quic.md); используется в [DNS](../11-infrastructure/dns.md), [DHCP](../11-infrastructure/dhcp.md), [NTP](../11-infrastructure/ntp.md).
+**Связи:** работает поверх [IP](../02-network/ip.md) / [IPv6](../02-network/ipv6.md); служит базой для [QUIC](quic.md); используется в [DNS](../10-infrastructure/dns.md), [DHCP](../10-infrastructure/dhcp.md), [NTP](../10-infrastructure/ntp.md).
